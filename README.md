@@ -126,19 +126,21 @@ My personal portfolio website project.
 
 ---
 
+
 <h2 align="center">✦ GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arishasaleem&show_icons=true&hide_border=true&bg_color=17120F&title_color=C8A98B&icon_color=C8A98B&text_color=E8D8C5" />
+<img src="https://github-readme-stats.vercel.app/api?username=Arishasaleem&show_icons=true&theme=transparent&hide_border=true&title_color=C8A98B&icon_color=C8A98B&text_color=E8D8C5" width="48%" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arishasaleem&layout=compact&hide_border=true&bg_color=17120F&title_color=C8A98B&text_color=E8D8C5" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arishasaleem&layout=compact&theme=transparent&hide_border=true&title_color=C8A98B&text_color=E8D8C5" width="48%" />
 
 <br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=Arishasaleem&hide_border=true&background=17120F&ring=C8A98B&fire=D6A77A&currStreakLabel=E8D8C5&sideLabels=E8D8C5&currStreakNum=E8D8C5&sideNums=C8A98B&dates=9A897A" />
+<img src="https://streak-stats.demolab.com/?user=Arishasaleem&theme=transparent&hide_border=true&ring=C8A98B&fire=C8A98B&currStreakLabel=C8A98B&sideLabels=E8D8C5&dates=9A897A" width="70%" />
 
 </div>
+
 
 ---
 
