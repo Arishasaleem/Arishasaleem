@@ -1,109 +1,105 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:100D0B,50:49372B,100:17120F&text=ARISHA%20SALEEM&fontColor=E8D8C5&fontSize=52&fontAlignY=42&desc=FRONTEND%20DEVELOPER%20%7C%20CREATIVE%20BUILDER&descSize=14&descAlignY=63&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F3E8D8,50:E8D8C5,100:C8A98B&text=Arisha%20Saleem&fontColor=49372B&fontSize=58&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Agentic%20AI%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Arisha Saleem, Full Stack and Agentic AI Developer" />
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=C8A98B&center=true&vCenter=true&width=600&lines=Crafting+Modern+Web+Experiences;Building+Clean+%26+Responsive+UIs;Turning+Design+Ideas+Into+Code;Always+Learning+%26+Creating" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=9A7860&center=true&vCenter=true&width=650&lines=I+build+full+stack+web+apps;I+create+AI+agents+%26+automations;From+idea+to+working+product" alt="What I do" />
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-17120F?style=for-the-badge&logo=github&logoColor=E8D8C5)](https://github.com/Arishasaleem)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-49372B?style=for-the-badge&logo=linkedin&logoColor=E8D8C5)](https://www.linkedin.com/in/arisha-saleem-7a81742b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C8A98B?style=for-the-badge&logo=linkedin&logoColor=49372B)](https://www.linkedin.com/in/arisha-saleem-7a81742b7/)
+[![Email](https://img.shields.io/badge/Email-E8D8C5?style=for-the-badge&logo=gmail&logoColor=49372B)](mailto:arishasaleem03@gmail.com)
 
 </div>
 
 ---
 
-<h2 align="center">✦ ABOUT ME</h2>
+## ☕ About Me
 
-Hey! I'm **Arisha Saleem**, a Frontend Developer from Pakistan.
-
-I enjoy transforming ideas into beautiful, responsive and user-friendly web experiences.
-
-I'm passionate about frontend development, creative UI design and exploring how AI can make web applications smarter.
-
-- 🎨 Building modern and responsive interfaces.
-- 💻 Working with React, Next.js and TypeScript.
-- ✨ Exploring UI/UX and creative web experiences.
-- 🤖 Exploring AI-powered web applications.
-- 🌱 Learning, experimenting and improving every day.
+```python
+arisha = {
+    "role": ["Full Stack Developer", "AI Application Builder"],
+    "based_in": "Karachi, Pakistan",
+    "studying": "BS Computer Science, Virtual University of Pakistan",
+    "training": "Agentic AI Developer Certification, GIAIC",
+    "community": "Student Coordinator at GIAIC",
+    "loves": ["clean UI", "AI agents", "automation"],
+}
+```
 
 ---
 
-<h2 align="center">✦ MY TECH STACK</h2>
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**FRONTEND DEVELOPMENT**
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend tools" />
 
-<br/><br/>
+**Backend & Database**
 
-**BACKEND & DATABASE**
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,mongodb,postgres,supabase,firebase" alt="Backend tools" />
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,postgres,supabase" />
+**Tools**
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker" alt="Developer tools" />
 
-**TOOLS & WORKFLOW**
+**AI & Automation**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker" />
+![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-C8A98B?style=for-the-badge&logo=openai&logoColor=49372B)
+![MCP](https://img.shields.io/badge/MCP-E8D8C5?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-D8C3AD?style=for-the-badge&logo=n8n&logoColor=49372B)
+![Vapi](https://img.shields.io/badge/Vapi-C8A98B?style=for-the-badge)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-E8D8C5?style=for-the-badge)
 
 </div>
 
 ---
 
-<h2 align="center">✦ SELECTED PROJECTS</h2>
+## ✨ Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 SITE CHECK</h3>
+### 🛋️ Functional E-commerce
+Furniture store website with a clean shopping-focused UI.
 
-A website-focused development project.
+`Next.js` `Tailwind` `Sanity`
 
-**Tech:** TypeScript
-
-<a href="https://github.com/Arishasaleem/SITE-CHECK">View Project →</a>
+[View Project →](https://github.com/Arishasaleem/functional-ecom)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🛒 POS FRONTEND</h3>
+### 🌐 Site Check
+A website-focused tool built with TypeScript.
 
-Frontend development for a Point of Sale application.
+`TypeScript`
 
-**Tech:** TypeScript
-
-<a href="https://github.com/Arishasaleem/POS-FRONTEND">View Project →</a>
+[View Project →](https://github.com/Arishasaleem/SITE-CHECK)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>💎 FUNCTIONAL ECOM</h3>
+### 🧾 POS Frontend
+User interface for a Point of Sale application.
 
-An e-commerce development project.
+`TypeScript`
 
-**Tech:** TypeScript
-
-<a href="https://github.com/Arishasaleem/functional-ecom">View Project →</a>
+[View Project →](https://github.com/Arishasaleem/POS-FRONTEND)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎨 PORTFOLIO</h3>
+### 🎨 Portfolio
+My personal portfolio website.
 
-My personal portfolio website project.
+`TypeScript`
 
-**Tech:** TypeScript
-
-<a href="https://github.com/Arishasaleem/portfolio-new">View Project →</a>
+[View Project →](https://github.com/Arishasaleem/portfolio-new)
 
 </td>
 </tr>
@@ -111,49 +107,18 @@ My personal portfolio website project.
 
 ---
 
-<h2 align="center">✦ CURRENTLY EXPLORING</h2>
+## 📊 GitHub Stats
 
 <div align="center">
 
-| Area | Focus |
-|:---|:---|
-| Frontend | Advanced React & Next.js |
-| UI/UX | Modern and responsive interfaces |
-| Development | TypeScript & clean code |
-| AI | Agentic AI & intelligent applications |
-
-</div>
-
----
-
-
-<h2 align="center">✦ GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Arishasaleem&show_icons=true&theme=transparent&hide_border=true&title_color=C8A98B&icon_color=C8A98B&text_color=E8D8C5" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arishasaleem&layout=compact&theme=transparent&hide_border=true&title_color=C8A98B&text_color=E8D8C5" width="48%" />
+<img src="https://streak-stats.demolab.com/?user=Arishasaleem&theme=transparent&hide_border=true&ring=C8A98B&fire=9A7860&currStreakNum=9A7860&sideNums=9A7860&currStreakLabel=9A7860&sideLabels=9A7860&dates=B49A83" width="75%" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=Arishasaleem&theme=transparent&hide_border=true&ring=C8A98B&fire=C8A98B&currStreakLabel=C8A98B&sideLabels=E8D8C5&dates=9A897A" width="70%" />
+### *Think creatively. Build intelligently. Keep evolving.*
 
-</div>
+💌 Open to collaboration and opportunities
 
-
----
-
-<h2 align="center">✦ MY PHILOSOPHY</h2>
-
-<div align="center">
-
-### Design with creativity. Code with purpose. Build with passion.
-
-*Every project is another opportunity to learn something new.*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:49372B,100:17120F&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C8A98B,100:F3E8D8&height=110&section=footer" width="100%" alt="" />
 
 </div>
