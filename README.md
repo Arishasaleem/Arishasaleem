@@ -8,6 +8,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-C8A98B?style=for-the-badge&logo=linkedin&logoColor=49372B)](https://www.linkedin.com/in/arisha-saleem-7a81742b7/)
 [![Email](https://img.shields.io/badge/Email-E8D8C5?style=for-the-badge&logo=gmail&logoColor=49372B)](mailto:arishasaleem03@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-D8C3AD?style=for-the-badge&logo=facebook&logoColor=49372B)](https://www.facebook.com/people/Arisha-Saleem/100076745056388/)
+[![Threads](https://img.shields.io/badge/Threads-C8A98B?style=for-the-badge&logo=threads&logoColor=49372B)](https://www.threads.com/@diaryof_arisha)
 
 </div>
 
